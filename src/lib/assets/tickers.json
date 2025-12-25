@@ -1,0 +1,507 @@
+{
+  "asOf": "2025-11-30",
+  "source": "https://www.jpx.co.jp/markets/statistics-equities/misc/tvdivq0000001vg2-att/data_j.xls",
+  "note": "TOPIX 100 (TOPIX Core30 + TOPIX Large70) from TSE listing data",
+  "items": [
+    {
+      "code": "2914",
+      "name": "日本たばこ産業",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "3382",
+      "name": "セブン＆アイ・ホールディングス",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "4063",
+      "name": "信越化学工業",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "4502",
+      "name": "武田薬品工業",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "4568",
+      "name": "第一三共",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "6098",
+      "name": "リクルートホールディングス",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "6367",
+      "name": "ダイキン工業",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "6501",
+      "name": "日立製作所",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "6503",
+      "name": "三菱電機",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "6758",
+      "name": "ソニーグループ",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "6857",
+      "name": "アドバンテスト",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "6861",
+      "name": "キーエンス",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "7011",
+      "name": "三菱重工業",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "7203",
+      "name": "トヨタ自動車",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "7267",
+      "name": "本田技研工業",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "7741",
+      "name": "ＨＯＹＡ",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "7974",
+      "name": "任天堂",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "8001",
+      "name": "伊藤忠商事",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "8031",
+      "name": "三井物産",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "8035",
+      "name": "東京エレクトロン",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "8058",
+      "name": "三菱商事",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "8306",
+      "name": "三菱ＵＦＪフィナンシャル・グループ",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "8316",
+      "name": "三井住友フィナンシャルグループ",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "8411",
+      "name": "みずほフィナンシャルグループ",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "8729",
+      "name": "ソニーフィナンシャルグループ",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "8766",
+      "name": "東京海上ホールディングス",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "9432",
+      "name": "ＮＴＴ",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "9433",
+      "name": "ＫＤＤＩ",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "9434",
+      "name": "ソフトバンク",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "9983",
+      "name": "ファーストリテイリング",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "9984",
+      "name": "ソフトバンクグループ",
+      "size": "TOPIX Core30"
+    },
+    {
+      "code": "1925",
+      "name": "大和ハウス工業",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "1928",
+      "name": "積水ハウス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "2502",
+      "name": "アサヒグループホールディングス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "2503",
+      "name": "キリンホールディングス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "2802",
+      "name": "味の素",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "3407",
+      "name": "旭化成",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "4188",
+      "name": "三菱ケミカルグループ",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "4307",
+      "name": "野村総合研究所",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "4452",
+      "name": "花王",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "4503",
+      "name": "アステラス製薬",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "4507",
+      "name": "塩野義製薬",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "4519",
+      "name": "中外製薬",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "4543",
+      "name": "テルモ",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "4578",
+      "name": "大塚ホールディングス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "4661",
+      "name": "オリエンタルランド",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "4689",
+      "name": "ＬＩＮＥヤフー",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "4901",
+      "name": "富士フイルムホールディングス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "5020",
+      "name": "ＥＮＥＯＳホールディングス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "5108",
+      "name": "ブリヂストン",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "5401",
+      "name": "日本製鉄",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "5802",
+      "name": "住友電気工業",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "5803",
+      "name": "フジクラ",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "6146",
+      "name": "ディスコ",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "6178",
+      "name": "日本郵政",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "6201",
+      "name": "豊田自動織機",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "6273",
+      "name": "ＳＭＣ",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "6301",
+      "name": "小松製作所",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "6326",
+      "name": "クボタ",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "6701",
+      "name": "日本電気",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "6702",
+      "name": "富士通",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "6723",
+      "name": "ルネサスエレクトロニクス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "6752",
+      "name": "パナソニック　ホールディングス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "6762",
+      "name": "ＴＤＫ",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "6902",
+      "name": "デンソー",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "6920",
+      "name": "レーザーテック",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "6954",
+      "name": "ファナック",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "6971",
+      "name": "京セラ",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "6981",
+      "name": "村田製作所",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "7182",
+      "name": "ゆうちょ銀行",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "7269",
+      "name": "スズキ",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "7270",
+      "name": "ＳＵＢＡＲＵ",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "7309",
+      "name": "シマノ",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "7733",
+      "name": "オリンパス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "7751",
+      "name": "キヤノン",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "7832",
+      "name": "バンダイナムコホールディングス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "7936",
+      "name": "アシックス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "8002",
+      "name": "丸紅",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "8015",
+      "name": "豊田通商",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "8053",
+      "name": "住友商事",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "8113",
+      "name": "ユニ・チャーム",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "8267",
+      "name": "イオン",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "8308",
+      "name": "りそなホールディングス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "8309",
+      "name": "三井住友トラストグループ",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "8591",
+      "name": "オリックス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "8604",
+      "name": "野村ホールディングス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "8630",
+      "name": "ＳＯＭＰＯホールディングス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "8697",
+      "name": "日本取引所グループ",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "8725",
+      "name": "ＭＳ＆ＡＤインシュアランスグループホールディングス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "8750",
+      "name": "第一生命ホールディングス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "8801",
+      "name": "三井不動産",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "8802",
+      "name": "三菱地所",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "8830",
+      "name": "住友不動産",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "9020",
+      "name": "東日本旅客鉄道",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "9021",
+      "name": "西日本旅客鉄道",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "9022",
+      "name": "東海旅客鉄道",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "9101",
+      "name": "日本郵船",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "9104",
+      "name": "商船三井",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "9202",
+      "name": "ＡＮＡホールディングス",
+      "size": "TOPIX Large70"
+    },
+    {
+      "code": "9735",
+      "name": "セコム",
+      "size": "TOPIX Large70"
+    }
+  ]
+}
