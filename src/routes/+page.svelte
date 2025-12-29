@@ -34,6 +34,8 @@
 
 <ul>
 	{#each filtered as t (t.code)}
-		<li>{t.code} {t.name}</li>
+		<li>
+			<a href="/stocks/{t.code}">{t.code} {t.name}</a>
+		</li>
 	{/each}
 </ul>
