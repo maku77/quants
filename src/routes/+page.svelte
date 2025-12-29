@@ -9,7 +9,7 @@
 
 	const tickers: Ticker[] = tickersData.items;
 
-	let query = '';
+	let query = $state('');
 
 	function normalizeCodeInput(value: string) {
 		return value
@@ -17,8 +17,10 @@
 			.replace(/\D/g, '');
 	}
 
-	$: normalized = normalizeCodeInput(query);
-	$: filtered = normalized ? tickers.filter((t) => t.code.includes(normalized)) : tickers;
+	const normalized = $derived(normalizeCodeInput(query));
+	const filtered = $derived(
+		normalized ? tickers.filter((t) => t.code.includes(normalized)) : tickers
+	);
 </script>
 
 <h1>銘柄検索</h1>
