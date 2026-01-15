@@ -10,13 +10,13 @@ onlyBuiltDependencies:
 devDependencies:
   '@sveltejs/adapter-auto':
     specifier: ^7.0.0
-    version: 7.0.0(@sveltejs/kit@2.49.2)
+    version: 7.0.0(@sveltejs/kit@2.49.5)
   '@sveltejs/adapter-cloudflare':
     specifier: ^7.2.4
-    version: 7.2.4(@sveltejs/kit@2.49.2)(wrangler@4.54.0)
+    version: 7.2.4(@sveltejs/kit@2.49.5)(wrangler@4.54.0)
   '@sveltejs/kit':
-    specifier: ^2.48.5
-    version: 2.49.2(@sveltejs/vite-plugin-svelte@6.2.1)(svelte@5.46.1)(vite@7.3.0)
+    specifier: ^2.49.5
+    version: 2.49.5(@sveltejs/vite-plugin-svelte@6.2.1)(svelte@5.46.1)(typescript@5.9.3)(vite@7.3.0)
   '@sveltejs/vite-plugin-svelte':
     specifier: ^6.2.1
     version: 6.2.1(svelte@5.46.1)(vite@7.3.0)
@@ -118,8 +118,8 @@ packages:
       '@jridgewell/trace-mapping': 0.3.9
     dev: true
 
-  /@emnapi/runtime@1.7.1:
-    resolution: {integrity: sha512-PVtJr5CmLwYAU9PZDMITZoR5iAOShYREoR45EyyLrbntV50mdePTgUn4AmOw90Ifcj+x2kRjdzr1HP3RrNiHGA==}
+  /@emnapi/runtime@1.8.1:
+    resolution: {integrity: sha512-mehfKSMWjjNol8659Z8KxEMrdSJDDot5SXMq00dM8BN4o+CLNXQ0xH2V7EchNHV4RmbZLmmPdEaXZc5H2FXmDg==}
     dependencies:
       tslib: 2.8.1
     dev: true
@@ -682,7 +682,7 @@ packages:
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [wasm32]
     dependencies:
-      '@emnapi/runtime': 1.7.1
+      '@emnapi/runtime': 1.8.1
     dev: true
     optional: true
 
@@ -936,37 +936,40 @@ packages:
       acorn: 8.15.0
     dev: true
 
-  /@sveltejs/adapter-auto@7.0.0(@sveltejs/kit@2.49.2):
+  /@sveltejs/adapter-auto@7.0.0(@sveltejs/kit@2.49.5):
     resolution: {integrity: sha512-ImDWaErTOCkRS4Gt+5gZuymKFBobnhChXUZ9lhUZLahUgvA4OOvRzi3sahzYgbxGj5nkA6OV0GAW378+dl/gyw==}
     peerDependencies:
       '@sveltejs/kit': ^2.0.0
     dependencies:
-      '@sveltejs/kit': 2.49.2(@sveltejs/vite-plugin-svelte@6.2.1)(svelte@5.46.1)(vite@7.3.0)
+      '@sveltejs/kit': 2.49.5(@sveltejs/vite-plugin-svelte@6.2.1)(svelte@5.46.1)(typescript@5.9.3)(vite@7.3.0)
     dev: true
 
-  /@sveltejs/adapter-cloudflare@7.2.4(@sveltejs/kit@2.49.2)(wrangler@4.54.0):
+  /@sveltejs/adapter-cloudflare@7.2.4(@sveltejs/kit@2.49.5)(wrangler@4.54.0):
     resolution: {integrity: sha512-uD8VlOuGXGuZWL+zbBYSjtmC4WDtlonUodfqAZ/COd5uIy2Z0QptIicB/nkTrGNI9sbmzgf7z0N09CHyWYlUvQ==}
     peerDependencies:
       '@sveltejs/kit': ^2.0.0
       wrangler: ^4.0.0
     dependencies:
       '@cloudflare/workers-types': 4.20251225.0
-      '@sveltejs/kit': 2.49.2(@sveltejs/vite-plugin-svelte@6.2.1)(svelte@5.46.1)(vite@7.3.0)
+      '@sveltejs/kit': 2.49.5(@sveltejs/vite-plugin-svelte@6.2.1)(svelte@5.46.1)(typescript@5.9.3)(vite@7.3.0)
       worktop: 0.8.0-next.18
       wrangler: 4.54.0
     dev: true
 
-  /@sveltejs/kit@2.49.2(@sveltejs/vite-plugin-svelte@6.2.1)(svelte@5.46.1)(vite@7.3.0):
-    resolution: {integrity: sha512-Vp3zX/qlwerQmHMP6x0Ry1oY7eKKRcOWGc2P59srOp4zcqyn+etJyQpELgOi4+ZSUgteX8Y387NuwruLgGXLUQ==}
+  /@sveltejs/kit@2.49.5(@sveltejs/vite-plugin-svelte@6.2.1)(svelte@5.46.1)(typescript@5.9.3)(vite@7.3.0):
+    resolution: {integrity: sha512-dCYqelr2RVnWUuxc+Dk/dB/SjV/8JBndp1UovCyCZdIQezd8TRwFLNZctYkzgHxRJtaNvseCSRsuuHPeUgIN/A==}
     engines: {node: '>=18.13'}
     hasBin: true
     peerDependencies:
       '@opentelemetry/api': ^1.0.0
       '@sveltejs/vite-plugin-svelte': ^3.0.0 || ^4.0.0-next.1 || ^5.0.0 || ^6.0.0-next.0
       svelte: ^4.0.0 || ^5.0.0-next.0
+      typescript: ^5.3.3
       vite: ^5.0.3 || ^6.0.0 || ^7.0.0-beta.0
     peerDependenciesMeta:
       '@opentelemetry/api':
+        optional: true
+      typescript:
         optional: true
     dependencies:
       '@standard-schema/spec': 1.1.0
@@ -975,7 +978,7 @@ packages:
       '@types/cookie': 0.6.0
       acorn: 8.15.0
       cookie: 0.6.0
-      devalue: 5.6.1
+      devalue: 5.6.2
       esm-env: 1.2.2
       kleur: 4.1.5
       magic-string: 0.30.21
@@ -984,6 +987,7 @@ packages:
       set-cookie-parser: 2.7.2
       sirv: 3.0.2
       svelte: 5.46.1
+      typescript: 5.9.3
       vite: 7.3.0
     dev: true
 
@@ -1156,6 +1160,10 @@ packages:
 
   /devalue@5.6.1:
     resolution: {integrity: sha512-jDwizj+IlEZBunHcOuuFVBnIMPAEHvTsJj0BcIp94xYguLRVBcXO853px/MyIJvbVzWdsGvrRweIUWJw8hBP7A==}
+    dev: true
+
+  /devalue@5.6.2:
+    resolution: {integrity: sha512-nPRkjWzzDQlsejL1WVifk5rvcFi/y1onBRxjaFMjZeR9mFpqu2gmAZ9xUB9/IEanEP/vBtGeGganC/GO1fmufg==}
     dev: true
 
   /error-stack-parser-es@1.0.5:
